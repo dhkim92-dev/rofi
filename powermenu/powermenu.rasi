@@ -1,0 +1,75 @@
+* {
+    bg: #0b1c2d;
+    bg-alt: #11263d;
+    border: #1f3b5c;
+    border-selected: #3a6ea5;
+    fg: #cfd8e3;
+    selected-bg: #163a5f;
+    selected-fg: #ffffff;
+
+    font: "Cousine  Nerd Font 14";
+    background-color: transparent;
+}
+
+/* 창 */
+window {
+    width: 420px;
+    location: center;
+    anchor: center;
+    background-color: @bg;
+    border-radius: 16px;
+    padding: 18px;
+    border: 2px;
+    border-color: @border;
+}
+
+/* 서치바 제거 */
+inputbar {
+    enabled: false;
+    background-color: transparent;
+}
+
+/* 메인 컨테이너 */
+mainbox {
+    background-color: transparent;
+    padding: 0px;
+    children: [ listview ];
+}
+
+/* 리스트 */
+listview {
+    background-color: transparent;
+    lines: 4;
+    spacing: 12px;
+    padding: 0px;
+}
+
+/* 버튼 */
+element {
+    background-color: @bg-alt;
+    padding: 14px;
+    border-radius: 12px;
+    border: 2px;
+    border-color: @border;
+}
+
+/* 버튼 텍스트 */
+element-text {
+    background-color: transparent;
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    expand: true;
+    text-color: @fg;
+}
+
+/* 선택된 버튼 */
+element selected {
+    background-color: @selected-bg;
+    border-color: @border-selected;
+}
+
+element selected element-text {
+    text-color: @selected-fg;
+}
+
+
